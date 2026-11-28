@@ -23,6 +23,15 @@ _In June 2023, I wrote the blog post [The How and Why of Reading 300 Papers in 5
 
 #### Papers Read in 2026:
 
+##### [26-11-28] [paper624]
+- Learning What Helps: Task-Aligned Context Selection for Vision Tasks 
+ [[pdf]](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Learning_What_Helps_Task-Aligned_Context_Selection_for_Vision_Tasks_CVPR_2026_paper.html) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/Learning%20What%20Helps%20Task-Aligned%20Context%20Selection%20for%20Vision%20Tasks.pdf)
+- `CVPR 2026`
+- [Miscellaneous]
+```
+Well-written and quite interesting paper. The approach is conceptually simple and makes sense overall I think, and seems to work quite well. Not sure if I agree with "Visualizations of selector and classifier attention (Fig. 4) reveal a learned division of labor: the Selector emphasizes global structure and contextual cues, while the Task model focuses on fine discriminative regions", but other than that things are solid. Would be interesting to see more examples of query-selected image pairs, to better understand what the learned selection actually does.
+```
+
 ##### [26-11-17] [paper623]
 - Towards Scalable Context-Aware Single-Cell Spatial Transcriptomics Prediction from Histology Images
  [[pdf]](https://arxiv.org/abs/2609.36429) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/Towards%20Scalable%20Context-Aware%20Single-Cell%20Spatial%20Transcriptomics%20Prediction%20from%20Histology%20Images.pdf)
