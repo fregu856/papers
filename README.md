@@ -23,6 +23,15 @@ _In June 2023, I wrote the blog post [The How and Why of Reading 300 Papers in 5
 
 #### Papers Read in 2026:
 
+##### [26-11-29] [paper626]
+- DistillPath: An Efficient 22M Distilled Pathology Encoder Approaching Large Foundation Model Performance
+ [[pdf]](https://arxiv.org/abs/2608.17872) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/DistillPath%20An%20Efficient%2022M%20Distilled%20Pathology%20Encoder%20Approaching%20Large%20Foundation%20Model%20Performance.pdf)
+- `ECCV Workshops 2026`
+- [Computational Pathology] 
+```
+Interesting paper, glad that I decided to read this. Conceptually simple method which makes sense, Figure 2 gives a very good overview. Neat that they use online tile streaming with their own implementation. Not exactly huge gains compared to the Kaiko student initialization / baseline, and quite far from the corresponding teacher (which of course is to be expected I suppose, but I've seen H0-mini be very close to or even a bit better than its teacher H-optimus-0, so maybe I was just hoping for a bit more), but still. The BrHis results in Table 2 seem a bit odd though, the Virchow2 student really stands out there. The PLISM robustness results in Table 6 compared to Table 4 are also quite interesting, that you get really strong performance when using the imagenet initialization. "Each run took about 24–29 GPU-hours on one NVIDIA RTX 4090", this is also really neat, that you can use a single quite small GPU and it still just takes roughly a day to run.
+```
+
 ##### [26-11-29] [paper625]
 - A Simple Recipe for Competitive Low-compute Self supervised Vision Models
  [[pdf]](https://arxiv.org/abs/2301.09451) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/A%20Simple%20Recipe%20for%20Competitive%20Low-compute%20Self%20supervised%20Vision%20Models.pdf)
