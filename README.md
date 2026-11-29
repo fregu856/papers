@@ -23,6 +23,15 @@ _In June 2023, I wrote the blog post [The How and Why of Reading 300 Papers in 5
 
 #### Papers Read in 2026:
 
+##### [26-11-29] [paper625]
+- A Simple Recipe for Competitive Low-compute Self supervised Vision Models
+ [[pdf]](https://arxiv.org/abs/2301.09451) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/A%20Simple%20Recipe%20for%20Competitive%20Low-compute%20Self%20supervised%20Vision%20Models.pdf)
+- `arxiv, 2023-01`
+- [Miscellaneous]
+```
+Somewhat interesting paper. Simple approach which makes sense. Not overly impressive results perhaps, I was probably expecting at least a bit more.
+```
+
 ##### [26-11-28] [paper624]
 - Learning What Helps: Task-Aligned Context Selection for Vision Tasks 
  [[pdf]](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Learning_What_Helps_Task-Aligned_Context_Selection_for_Vision_Tasks_CVPR_2026_paper.html) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/Learning%20What%20Helps%20Task-Aligned%20Context%20Selection%20for%20Vision%20Tasks.pdf)
