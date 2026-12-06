@@ -23,6 +23,15 @@ _In June 2023, I wrote the blog post [The How and Why of Reading 300 Papers in 5
 
 #### Papers Read in 2026:
 
+##### [26-12-06] [paper627]
+- RAPID: How to Distill Models In-Domain (Fast)
+ [[pdf]](https://arxiv.org/abs/2612.06138v1) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/RAPID%20How%20to%20Distill%20Models%20In-Domain%20(Fast).pdf)
+- `arxiv, 2026-12`
+- [Miscellaneous] 
+```
+Quite interesting paper. Their approach makes sense overall I think, for exampel to start distillation at a low resolution and increasing it in steps. Table 5 is interesting/surprising, that distilling ViT-S --> ViT-Ti is quite a lot better than ViT-B --> ViT-Ti when distilling on imagenet, but then when doing in-domain distillation ViT-B --> ViT-Ti is a bit better. Also, in Figure 4 and Table 1, the student actually outperforms the teacher a bit in some cases.
+```
+
 ##### [26-11-29] [paper626]
 - DistillPath: An Efficient 22M Distilled Pathology Encoder Approaching Large Foundation Model Performance
  [[pdf]](https://arxiv.org/abs/2608.17872) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/DistillPath%20An%20Efficient%2022M%20Distilled%20Pathology%20Encoder%20Approaching%20Large%20Foundation%20Model%20Performance.pdf)
