@@ -23,6 +23,15 @@ _In June 2023, I wrote the blog post [The How and Why of Reading 300 Papers in 5
 
 #### Papers Read in 2026:
 
+##### [26-12-06] [paper628]
+- Self-Supervised Models are Continual Learners
+ [[pdf]](https://arxiv.org/abs/2112.04215v2) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/Self-Supervised%20Models%20are%20Continual%20Learners.pdf)
+- `CVPR 2022`
+- [Miscellaneous] 
+```
+Solid and fairly interesting paper. Pretty neat perspective on this, "continual self-supervised learning". The approach is conceptually simple and makes sense. Quite interesting about the role/purpose of the predictor in the "Distillation through SSL losses" subsection in 5.
+```
+
 ##### [26-12-06] [paper627]
 - RAPID: How to Distill Models In-Domain (Fast)
  [[pdf]](https://arxiv.org/abs/2612.06138v1) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/RAPID%20How%20to%20Distill%20Models%20In-Domain%20(Fast).pdf)
