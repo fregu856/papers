@@ -23,6 +23,15 @@ _In June 2023, I wrote the blog post [The How and Why of Reading 300 Papers in 5
 
 #### Papers Read in 2026:
 
+##### [26-12-11] [paper630]
+- Looped Vision Transformers Retain More of a Pathology Foundation Model per Parameter
+ [[pdf]](https://www.biorxiv.org/content/10.64898/2026.12.03.771197v1) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/Looped%20Vision%20Transformers%20Retain%20More%20of%20a%20Pathology%20Foundation%20Model%20per%20Parameter.pdf)
+- `biorxiv, 2026-12`
+- [Computational Pathology] 
+```
+Fairly interesting paper. Funny coincidence that I read this directly after "Does Knowledge Distillation Really Work?", as they focus quite a lot on fidelity (how well the student features match the teacher features) here as well. Kind of neat that they distill using just 945 WSIs, but definitely not ideal that the downstream performance evaluation is on these same 945 WSIs. Also, I don't quite see the point of using looped transformers, "Because these gains are in parameters rather than compute, looping is best suited to settings where model size, rather than inference cost, is the constraint", because I can't really think of any pathology application where model size actually would be more important than inference cost/speed? I liked the Introduction etc though, good references to seemingly interesting papers.
+```
+
 ##### [26-12-11] [paper629]
 - Does Knowledge Distillation Really Work?
  [[pdf]](https://arxiv.org/abs/2106.05945) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/Does%20Knowledge%20Distillation%20Really%20Work%3F.pdf)
