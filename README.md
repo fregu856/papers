@@ -23,6 +23,15 @@ _In June 2023, I wrote the blog post [The How and Why of Reading 300 Papers in 5
 
 #### Papers Read in 2026:
 
+##### [26-12-11] [paper629]
+- Does Knowledge Distillation Really Work?
+ [[pdf]](https://arxiv.org/abs/2106.05945) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/Does%20Knowledge%20Distillation%20Really%20Work%3F.pdf)
+- `NeurIPS 2021`
+- [Miscellaneous] 
+```
+Quite interesting paper. I was slightly confused while reading, but then afterwards it seems pretty clear what they study and claim to find. They separate fidelity ("the ability of a student to match a teacher’s predictions") from generalization, and specifically study fidelity. Their main claims are basically that "while knowledge distillation can improve student generalization, it does not typically work as it is commonly understood: there often remains a surprisingly large discrepancy between the predictive distributions of the teacher and the student" and "We identify difficulties in optimization as a key reason for why the student is unable to match the teacher". This is also interesting: "the student can exceed the teacher performance [...] This result is only possible by virtue of failing at the distillation procedure: if the student matched the teacher perfectly then the student could not outperform the teacher".
+```
+
 ##### [26-12-06] [paper628]
 - Self-Supervised Models are Continual Learners
  [[pdf]](https://arxiv.org/abs/2112.04215v2) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/Self-Supervised%20Models%20are%20Continual%20Learners.pdf)
