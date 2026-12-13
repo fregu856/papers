@@ -25,7 +25,7 @@ _In June 2023, I wrote the blog post [The How and Why of Reading 300 Papers in 5
 
 ##### [26-12-13] [paper631]
 - Generative Models in Industrial Drug Discovery: Perspectives from REINVENT
- [[pdf]](https://pubs.rsc.org/sc/article/doi/10.1039/d6sc06542b/1386871/Generative-models-in-industrial-drug-discovery) [[annotated pdf]]()
+ [[pdf]](https://pubs.rsc.org/sc/article/doi/10.1039/d6sc06542b/1386871/Generative-models-in-industrial-drug-discovery) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/Generative%20Models%20in%20Industrial%20Drug%20Discovery%20Perspectives%20from%20REINVENT.pdf)
 - `Chemical Science, 2026`
 - [ML for Drug Discovery]
 ```
