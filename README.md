@@ -23,6 +23,15 @@ _In June 2023, I wrote the blog post [The How and Why of Reading 300 Papers in 5
 
 #### Papers Read in 2026:
 
+##### [26-12-13] [paper633]
+- Understanding the Role of the Projector in Knowledge Distillation
+ [[pdf]](https://arxiv.org/abs/2303.11098) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/Understanding%20the%20Role%20of%20the%20Projector%20in%20Knowledge%20Distillation.pdf)
+- `AAAI 2024`
+- [Miscellaneous] 
+```
+Fairly interesting paper. This is the distillation method used in the G2L paper I read just before. It is indeed simple: linear projection layer on the student features, batchnorm on both student and teacher, and then this LogSum loss. Don't quite understand the theoretical analysis in Section 3, or whether that's meaningful in practice. The LogSum loss is quite interesting though, the fact that it's doing the opposite of a robust loss like L1. So there are papers using L1 or smoothL1, and papers using this LogSum, seemingly getting good results with both approaches. Which is kind of odd? Which type of loss is actually better for doing distillation? And is there an intuitive explanation why?
+```
+
 ##### [26-12-13] [paper632]
 - G2L: From Giga-Scale to Cancer-Specific Large-Scale Pathology Foundation Models via Knowledge Distillation
  [[pdf]](https://arxiv.org/abs/2510.11176) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/G2L%20From%20Giga-Scale%20to%20Cancer-Specific%20Large-Scale%20Pathology%20Foundation%20Models%20via%20Knowledge%20Distillation.pdf)
