@@ -23,6 +23,15 @@ _In June 2023, I wrote the blog post [The How and Why of Reading 300 Papers in 5
 
 #### Papers Read in 2026:
 
+##### [26-12-13] [paper631]
+- Generative Models in Industrial Drug Discovery: Perspectives from REINVENT
+ [[pdf]](https://pubs.rsc.org/sc/article/doi/10.1039/d6sc06542b/1386871/Generative-models-in-industrial-drug-discovery) [[annotated pdf]]()
+- `Chemical Science, 2026`
+- [ML for Drug Discovery]
+```
+Fairly interesting paper. Gave a pretty good overview and some background, I think it was fairly useful for me to read this.
+```
+
 ##### [26-12-11] [paper630]
 - Looped Vision Transformers Retain More of a Pathology Foundation Model per Parameter
  [[pdf]](https://www.biorxiv.org/content/10.64898/2026.12.03.771197v1) [[annotated pdf]](https://github.com/fregu856/papers/blob/master/commented_pdfs/Looped%20Vision%20Transformers%20Retain%20More%20of%20a%20Pathology%20Foundation%20Model%20per%20Parameter.pdf)
